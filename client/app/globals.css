@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-outfit), system-ui, sans-serif;
+
+  /* Surfaces */
+  --color-ink: #0a0c1a;
+  --color-ink-raised: #12152b;
+  --color-ink-overlay: #1a1e3a;
+
+  /* Brand (vibrant) */
+  --color-brand-violet: #8b5cf6;
+  --color-brand-fuchsia: #e879f9;
+  --color-brand-cyan: #22d3ee;
+  --color-brand-blue: #3987e5;
+
+  /* Status — validated on #12152b; always paired with icon + label */
+  --color-safe: #0ca30c;
+  --color-elevated: #fab219;
+  --color-risk: #d03b3b;
+
+  --animate-float: float 7s ease-in-out infinite;
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-14px); }
+  }
+}
+
+html {
+  color-scheme: dark;
+}
+
+html[data-scroll-behavior="smooth"] {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-ink);
+  color: #f2f3fb;
+}
+
+::selection {
+  background: color-mix(in oklab, var(--color-brand-violet) 60%, transparent);
+}
+
+.text-gradient {
+  background: linear-gradient(
+    100deg,
+    var(--color-brand-cyan) 0%,
+    var(--color-brand-violet) 45%,
+    var(--color-brand-fuchsia) 90%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.glow-ring {
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.08),
+    0 20px 60px -12px rgba(139, 92, 246, 0.35);
+}

@@ -1,0 +1,13 @@
+scikit-learn
+pandas
+joblib
+fastapi
+uvicorn[standard]
+httpx
+rich
+confluent-kafka
+sqlalchemy
+pyjwt
+bcrypt
+email-validator
+python-dotenv

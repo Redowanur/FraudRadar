@@ -1,0 +1,38 @@
+# BACKEND
+.venv/
+__pycache__/
+*.pyc
+.env
+server/data/creditcard.csv
+server/data/*.db
+server/model/*.joblib
+g.txt
+
+# FRONTEND
+client/node_modules
+
+# testing
+client/coverage
+
+# next.js
+client/.next/
+client/out/
+
+# production
+client/build
+
+# debug
+client/npm-debug.log*
+client/yarn-debug.log*
+client/yarn-error.log*
+client/.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+client/.env*
+
+# vercel
+client/.vercel
+
+# typescript
+client/*.tsbuildinfo
+client/next-env.d.ts
